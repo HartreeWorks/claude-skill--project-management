@@ -29,7 +29,7 @@ Ask: "Any initial content to add? (paste content, or say 'empty' for a blank doc
 
 ### Step 4: Create Google Doc
 Use `mcp__google-workspace__create_doc` with:
-- `user_google_email`: "pete.hartree@gmail.com"
+- `user_google_email`: "your-email@example.com"
 - `title`: {document name from Step 2}
 - `content`: {initial content if provided}
 
